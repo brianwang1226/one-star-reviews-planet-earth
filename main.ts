@@ -1,7 +1,12 @@
+// One-Star Reviews of Planet Earth — make.fun entry ($2).
+// The review: Earth gets one star because its night-light — the moon —
+// is 384,400 km away, has no dimmer, and still wakes the baby.
+// Rating first, then one specific complaint, then a short kicker.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = "One star. The night-light is 384,400 km away, has no dimmer, and still wakes the baby."; // the moon is Earth's night-light: far away, no dimmer, still loud enough to wake a baby
+// The entry line. Gate: one plain-text line, 1-159 characters.
+const ENTRY = "One star. The night-light is 384,400 km away, has no dimmer, and still wakes the baby.";
 
 const length = [...ENTRY].length;
 if (length < 1 || length > 159 || ENTRY.trim().length === 0 || ENTRY.includes("\n")) {
